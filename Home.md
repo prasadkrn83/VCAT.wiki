@@ -18,22 +18,25 @@ Reducing all background noise will significantly help increase the VCAT tools' v
 1. Download the VCAT extension from the following link and extract the contents to a folder named "VCAT".
    Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
 2. Open your chrome browser.
-3. Open the Extension Management page by navigating to chrome://extensions.  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
-4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
-5. Click the LOAD UNPACKED button and select the extension directory.
+3. Open the Extension Management page by navigating to [chrome://extensions](chrome://extensions).  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools, then selecting Extensions.
+4. Next, enable Developer Mode by clicking the toggle switch next to Developer mode.
+5. Click the LOAD UNPACKED button and select the VCAT extension directory, where you extracted the VCAT.zip file.  Make sure to select the VCAT directory name.
+
+## VCAT Trigger word:
+The VCAT tool requires a predefined trigger word before each voice command.  The trigger word is **Computer**.  Please use "Computer" before **each** command listed below.
 
 ## List of commands available on the VCAT tool
-The VCAT tool expects users to speak the command in a specific syntax as explained below:
+The VCAT tool requires users to speak commands in a specific syntax, as explained below:
 
-1. Scrolling on the webpage:
+1. Scrolling through the web page:
 
-   i. Scroll Page Up: Used to scroll the web page up by one screen.
+   i. **Scroll Page Up**: Used to scroll the web page up by one screen.
 
-   ii. Scroll Page Down: Used to scroll the web page down by one screen.
+   ii. **Scroll Page Down**: Used to scroll the web page down by one screen.
 
-   iii. Scroll Page to Top: Used to scroll the web page to the top end.
+   iii. **Scroll Page to Top**: Used to scroll the web page to the top end.
 
-   iv. Scroll Page to End:  Used to scroll the web page to the bottom end.
+   iv. **Scroll Page to End**:  Used to scroll the web page to the bottom end.
 
 2. Generate Selenium Test case:
 Selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
@@ -118,8 +121,7 @@ Example:
 
 6. Expand auto complete configuration: Used to expand the Autocomplete accordion tab.
  
-## VCAT Trigger word:
-After prolonged inactivity in VCAT, the speech recognition would go into a sleep mode. A detection of any speech would activate VCAT again into listening mode. Sometimes it was observed that the first word was missed between the activation of VCAT into the listening mode and recognition of the spoken words. Hence to ensure that the complete command is recognized a hot word “computer” is used. Hence every command in VCAT should be prefixed by the hot word “Computer”. Skipping the hot word would not stop the VCAT from recognizing or executing the recognized command but the efficiency of success is low.
+
  
 ## Auto complete configuration
 In situation where certain texts have to be used in text box which are not normal english words the auto complete configuration can be used. The auto complete entries are identified by "key"-"value" pair. The key denotes the reference to the text value and the the "value" denotes its value. 
