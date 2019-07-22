@@ -1,23 +1,24 @@
 # Introduction
-Voice Controlled Accessibility and Testing(VCAT) tool is primarily aimed to help users to perform the following two tasks:
-1. Webpage navigation by giving voice commands.
-2. Automatically generate Java-Selenium testcases.
+The Voice Controlled Accessibility and Testing (VCAT) tool is primarily aimed to help users perform the following tasks:
 
-VCAT is a chrome browser extension that runs on the browser. The tool waits for the users to speak into the microphone and provide instructions and tries to execute the command on the webpage that is currently open. The following are the requirements for VCAT to work currently:
-1. The VCAT options page will be automatically opened every time the chrome browser is launched. This page must be kept open at all times for VCAT to accept and execute voice commands. In case the options page is closed, then click on the VCAT icon next to the address bar on the browser and then click on options.
-2. A working microphone is connected to the computer.
+1. Navigate the web using voice commands, and
+2. Automatically generate Java-Selenium test cases.
 
-When VCAT tool is installed for the first time, the browser requests permission for access for Microphone access. The user must click allow to let the tool get access to the microphone.
-The tool executes the commands that are given by the user on the currently active tab.
+VCAT is a browser extension that runs in the chrome browser. The tool waits for the user to speak into the microphone and provide commands, and executes those commands on the currently opened web page. The following are requirements in order for VCAT to work properly:
 
-### What to do if VCAT is unresponsive or not able to recognize the voice commands?
-Reducing all background noise will significantly help in increasing the tools voice recognition efficiency. At any point of time VCAT is unresponsive, close the browser and relaunch it again. 
+1. A working microphone is connected to the computer.
+2. After following the installation instructions below, the VCAT options page will automatically open every time the chrome browser is launched.  Note - the VCAT options tab must be kept open at all times in order for VCAT to accept and execute voice commands. In case the options page is closed, then click on the VCAT icon next to the address bar on the browser and then click on options.
+
+When the VCAT tool is installed for the first time, the browser requests permission to access your microphone. You must click "Allow", to let the tool access your microphone.  As noted, the VCAT tool executes the commands that are given by the user on the currently active tab.
+
+### What to do if VCAT is unresponsive or not able to recognize voice commands?
+Reducing all background noise will significantly help increase the VCAT tools' voice recognition efficiency. If at any point in time VCAT becomes unresponsive, please close and relaunch the browser.
 
 ## Steps to install VCAT
-1. Download the VCAT extension from the following link and extract its content to a folder "VCAT"
+1. Download the VCAT extension from the following link and extract the contents to a folder named "VCAT".
    Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
-2. Launch chrome browser
-3. Open the Extension Management page by navigating to chrome://extensions.The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
+2. Open your chrome browser.
+3. Open the Extension Management page by navigating to chrome://extensions.  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
 4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
 5. Click the LOAD UNPACKED button and select the extension directory.
 
