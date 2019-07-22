@@ -9,7 +9,9 @@ VCAT is a chrome browser extension that runs on the browser. The tool waits for 
 
 When VCAT tool is installed for the first time, the browser requests permission for access for Microphone access. The user must click allow to let the tool get access to the microphone.
 The tool executes the commands that are given by the user on the currently active tab.
-At any point of time VCAT is unresponsive, close the browser and relaunch it again. Reducing all background noise will significantly help in increasing the tools voice recognition efficiency
+
+### What to do if VCAT is unresponsive or not able to recognize the voice commands?
+Reducing all background noise will significantly help in increasing the tools voice recognition efficiency. At any point of time VCAT is unresponsive, close the browser and relaunch it again. 
 
 ## Steps to install VCAT
 1. Download the VCAT extension from the following link and extract its content to a folder "VCAT"
