@@ -26,9 +26,24 @@ Reducing all background noise will significantly help increase the VCAT tools' v
 The VCAT tool requires a predefined trigger word before each voice command.  The trigger word is **Computer**.  Please use "Computer" before **each** command listed below.
 
 ## List of commands available on the VCAT tool
+
 The VCAT tool requires users to speak commands in a specific syntax, as explained below:
 
-1. Scrolling through the web page:
+1. Basic Browser operations:
+
+   i. **Open New Tab**: Used to launch a new, blank tab. 
+
+   ii. **Open <url>**: Used to launch the url provided in the command on the current tab. Example: open google dot com to launch "google.com".
+
+  iii. **Refresh** | **Refresh Web Page**: Used to refresh the current tab.
+
+   iv. **Go Back**: Used to trigger the back button click on the current tab
+
+   v. **Go Forward**: Used to trigger the forward button click on the current tab.
+
+   vi. **Close Tab**: Used to close the current tab.
+
+2. Scrolling through the web page:
 
    i. **Scroll Page Up**: Used to scroll the web page up by one screen.
 
@@ -57,22 +72,26 @@ Example usage: Select all Links, Select all Buttons, Select all Text Boxes
 
    ii. Select number <number>: Once the elements have been selected, they will be numbered. This command is used to select an element on which the user wants to trigger further action. Example: Select number 1
 
-5. **Deselect**: Can be used to deselect all selected elements on the page. 
+   iii. **Deselect**: Can be used to deselect all selected elements on the page. 
 
-6. **Click on number <number>**: The command is used along with the select all command. Used to issue a click command to any selected element on the web page. Example: Click on Number 5.
+3. Click Command: The click command is used to click  specific element on the web page. There are two types of possible click operations on the web page:
 
-7. **Click on <label>**: Used to click a element that can be identified by an associated label on the web page. Labels described by the aria tags can also be used in this command. Example : Click on Home.
+   i. **Click on number <number>**: The command is used along with the select all command. Used to issue a click command to any selected element on the web page. Example: Click on Number 5.
 
-8. **Set <label> As <value>**: Used to set the value of the element identified by the label on the web page, to the given value. Example: Set Search As Java.  Here, Search is the label of the text box, and Java is the value you want entered.
+   ii. **Click on <label>**: Used to click a element that can be identified by an associated label on the web page. Labels described by the aria tags can also be used in this command. Example : Click on Home.
 
-9. **Enter Value <text>** : Used to set the value of the selected text box to the given value.
+3. Set/Enter Command: This command is used to fill up text boxes on the web page and can be done in the following ways:
+
+   i. **Set <label> As <value>**: Used to set the value of the element identified by the label on the web page, to the given value. Example: Set Search As Java.  Here, Search is the label of the text box, and Java is the value you want entered.
+
+   ii. **Enter Value <text>** : Used to set the value of the selected text box to the given value.
 Example of steps to enter text into a text box:
 
    a. Select All Text Boxes.
    b. Select Number 5.
    c. Enter Value “Java selenium”.
 
-10. **Enter Value Hash <keyname>**: Used to set the value of the currently selected text box, to the value of the key defined in the VCAT configuration page. If the given key in the command is not found in the configuration page, then the command is ignored.
+   iii. **Enter Value Hash <keyname>**: Used to set the value of the currently selected text box, to the value of the key defined in the VCAT configuration page. If the given key in the command is not found in the configuration page, then the command is ignored.
 
 Example of steps to use Hash Values:
 
@@ -81,19 +100,7 @@ Example of steps to use Hash Values:
    c. Enter Value Hash UserName
       (note - in this example, UserName was predefined as a key-value pair in the configurations page.)
 
-11. **Open New Tab**: Used to launch a new, blank tab. 
-
-12. **Open <url>**: Used to launch the url provided in the command on the current tab. Example: open google dot com to launch "google.com".
-
-13. **Refresh** | **Refresh Web Page**: Used to refresh the current tab.
-
-14. **Go Back**: Used to trigger the back button click on the current tab
-
-15. **Go Forward**: Used to trigger the forward button click on the current tab.
-
-16. **Close Tab**: Used to close the current tab.
-
-Generate Selenium Test Case
+4. Generate Selenium Test Case
 A selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
 
    i. **Generate Test Case**: This will turn on the test case generation mode of the tool. All of the successful voice commands will be recorded to be used in the test case generation.
@@ -105,6 +112,7 @@ A selenium test case will be generated with the sequence of commands instructing
    iii. **Close Message**: Used to close the message dialog overlay from the previous step.
 
 ## VCAT Configuration Page specific commands:
+
 1. **Add Row**: Used to add a new row to the auto-complete configuration table.
 
 2. **Save**: Used to save the changes made on the auto-complete configuration table.
