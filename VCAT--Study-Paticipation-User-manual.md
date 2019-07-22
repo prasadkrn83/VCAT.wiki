@@ -1,104 +1,101 @@
-# Testing of Microphone on the computer
-To ensure the microphone is working correctly on the computer please run the test on your computer as described in the following link:
+# Testing Your Computer's Microphone
+To ensure the microphone is working correctly, please run the test on your computer as described in the following link:
 * [Test microphone on Windows](https://support.microsoft.com/en-us/help/4027981/windows-10-how-to-set-up-and-test-microphones)
 * [Test microphone on MAC](https://support.apple.com/guide/mac-help/control-access-to-your-microphone-on-mac-mchla1b1e1fe/mac)
 
 # Steps to install VCAT
 1. Download the VCAT extension from the following link and extract its content to a folder "VCAT"
    Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
-2. Launch chrome browser
+2. Launch chrome browser.
 3. Open the Extension Management page by navigating to chrome://extensions.The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
 4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
 5. Click the LOAD UNPACKED button and select the extension directory.
 
-# Testcases for the Study participation
+# Test Cases for the Study Participation
 
-a. After installing the VCAT extension restart the browser. 
-b. The VCAT configuration page opens by default. Keep it opened at all time to enable VCAT to recognize and execute voice commands.
-c. In the options page enter the study participation username as provided to you and click set.
+a. After installing the VCAT extension, please restart your chrome browser. 
+b. The VCAT configuration page will open by default. Keep it open at all times, to enable VCAT to recognize and execute voice commands.
+c. In the options page, enter the study participation username as provided to you and click set.
 
-## Setting Auto complete configuration.
+## Setting-up the Auto Complete Configuration Section.
+1. Create an auto complete configuration entry as  "username"="_username provided to you_".
+2. Create an auto complete configuration entry as  "emailid"="test@gmail.com".
+3. Create an auto complete configuration entry as  "password"="_password of your choice_".
+   (Note - please do not use a personal password, since this information is stored for using VCAT to test a login page, as part of participation study.  Therefore, please use a generic, non-personal password.)  
 
-Create an auto complete configuration entry as  "username"="_username provided to you_" 
+### Test Case 1: Registration and Login
+A simple Registration and login test case. 
 
-Create an auto complete configuration entry as  "emailid"="test@gmail.com"
-
-Create an auto complete configuration entry as  "password"="_password of your choice_" 
- 
-
-
-  ### Testcase 1: Registration and Login
-
-  A simple Registration and login test case : [Testcase 1](http://www.prasadkrn.com/register.php)
-
-   a. Open a new tab in the chrome browser.
-
-   b. Open the registration page : "http://www.prasadkrn.com/register.php"
+   a. With the VCAT options tab open, open a new tab in the chrome browser.
+   b. Open the test registration page, in the new tab: [http://www.prasadkrn.com/register.php](http://www.prasadkrn.com/register.php)
 
    Voice command sequence for registration : 
 
-   1. Computer Generate Test case
-   2. Computer Set username as hash username
-   2. Computer Set email as hash email
-   3. Computer Set password as hash password
-   4. Computer Set repeat password as hash password
+   1. Computer Generate Test Case
+   2. Computer Set Username as Hash Username
+   2. Computer Set Email as Hash Email
+   3. Computer Set Password as Hash Password
+   4. Computer Set Repeat Password as Hash Password
    5. Computer Click on Register
-   6. Computer Complete test case
+   6. Computer Complete Test Case
 
-   Voice command sequence for login : 
+   Voice command sequence for login: 
 
-   1. Computer generate test case
-   2. Computer set username as hash username
-   3. Computer set password as hash password
-   4. Computer click on login
-   5. Computer complete test case.
+   After completing the test registration portion above, use these voice commands:
 
-### Testcase 2: Google Search : To perform google search test case: [Google](www.google.com)
+   1. Computer Generate Test Case
+   2. Computer Set Username as Hash Username
+   3. Computer Set Password as Hash Password
+   4. Computer Click on Login
+   5. Computer Complete Test Case.
 
-   1. Computer open new tab
-   2. Computer open google dot com
-   3. Computer generate test case
-   4. Computer set search as Java
-   5. Computer click on google search
-   6. Computer complete test case.
+### Test Case 2: Google Search 
 
-### Testcase 3:  Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
+   1. Computer Open New Tab
+   2. Computer Open Google Dot Com
+   3. Computer Generate Test Case
+   4. Computer Set Search as Java
+   5. Computer Click on Google Search
+   6. Computer Complete Test Case.
 
-   1. Computer open new tab
-   2. Computer open expedia dot com
-   3. Computer generate test case
-   4. Computer Select all text box
-   5. Computer Select number 4
-   6. Computer enter value Austin
-   7. Computer Select number 5
-   8. Computer enter value Dallas
-   9. Computer Select number 6
+### Test Case 3:  Expedia Flight Search  
+
+   1. Computer Open New Tab
+   2. Computer Open Expedia Dot Com
+   3. Computer Generate Test Case
+   4. Computer Select all Text Boxes
+   5. Computer Select Number <#> _(Note - the # corresponding to the Origin field.) _
+   6. Computer Enter Value Dallas
+   7. Computer Select Number <#> _(Note - the # corresponding to the Destination field.) _
+   8. Computer Enter Value New York
+   9. Computer Select Number <#> _(Note - the # corresponding to the Departure date field.) _
    10. Computer enter value 10 August 2019
-   11. Computer Select number 7
+   11. Computer Select number <#> _(Note - the # corresponding to the Return date field.) _
    12. Computer enter value 20 August 2019
-   13. Computer select all buttons
-   14. Computer click number 5
-   15. Computer complete test case
+   13. Computer Select All Buttons
+   14. Computer Click Number <#> _(Note - the # corresponding to the Flight Search button.) _
+   15. Computer Complete Test Case
 
-### Testcase 4:  Expedia flight search : To perform a flight search at the Expedia website [Expedia](www.expedia.com)
+### Testcase 4:  Amazon Shopping Cart
 
-   1. Computer open new tab
-   2. Computer open amazon dot com
-   3. Computer generate test case
-   4. Computer set search to paint brushes
-   5. Computer click on go
-   6. Computer scroll down
-   7. Computer select all images
-   8. Computer click on number 5
-   9. Computer Click on Add to cart
-   10. Computer complete test case
+   1. Computer Open New Tab
+   2. Computer Open Amazon Dot Com
+   3. Computer Generate Test Case
+   4. Computer Set Search as Paint Brushes
+   5. Computer Click on Go
+   6. Computer Scroll Page Down
+   7. Computer Select All Images
+   8. Computer Click on Number <#> _(Note - any # corresponding to any image of Paint Brushes) _
+   9. Computer Click on Add To Cart
+   10. Computer Complete Test Case
 
- ### Testcase 5: University of Texas at Arlington(UTA) website Navigation  : To navigate in the UTA website : [UTA](www.uta.edu)
-   1. Computer open new tab
-   2. Computer open uta dot edu
-   3. Computer generate test case
-   4. Computer scroll to end of the page
-   5. Computer click on link admissions
-   6. Computer scroll to end of the page
-   7. Computer click on apply today
-   8. Computer complete test case
+ ### Test Case 5: University of Texas at Arlington (UTA) Website Navigation
+
+   1. Computer Open New Tab
+   2. Computer Open UTA Dot Edu
+   3. Computer Generate Test Case
+   4. Computer Scroll Page to End
+   5. Computer Click on Admissions
+   6. Computer Scroll Page to End
+   7. Computer Click on Apply Today
+   8. Computer Complete Test Case
