@@ -10,6 +10,14 @@ VCAT is a chrome browser extension that runs on the browser. The tool waits for 
 When VCAT tool is installed for the first time, the browser requests permission for access for Microphone access. The user must click allow to let the tool get access to the microphone.
 The tool executes the commands that are given by the user on the currently active tab.
 
+## Steps to install VCAT
+1. Download the VCAT extension from the following link and extract its content to a folder "VCAT"
+   Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
+2. Launch chrome browser
+3. Open the Extension Management page by navigating to chrome://extensions.The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
+4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
+5. Click the LOAD UNPACKED button and select the extension directory.
+
 ## List of commands available on the VCAT tool
 The VCAT tool expects users to speak the command in a specific syntax as explained below:
 
