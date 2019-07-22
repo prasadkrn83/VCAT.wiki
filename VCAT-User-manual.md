@@ -127,7 +127,9 @@ To ensure the microphone is working correctly on the computer please run the tes
 
 1. ### Testcase 1: Registration and Login
 A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
+
    a. Open a new tab in the chrome browser.
+
    b. Open the registration page : "www.prasadkrn.com/registration.php"
 
    Voice command sequence for registration : 
