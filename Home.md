@@ -17,7 +17,7 @@ Reducing all background noise will significantly help increase the VCAT tools' v
 ## Steps to install VCAT
 1. Download the VCAT extension from the following link and extract the contents to a folder named "VCAT".
    Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
-2. Open your chrome browser.
+2. Open the chrome browser.
 3. Open the Extension Management page by navigating to **chrome://extensions**.  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools, then selecting Extensions.
 4. Next, enable Developer Mode by clicking the toggle switch next to Developer mode.
 5. Click the LOAD UNPACKED button and select the VCAT extension directory, where you extracted the VCAT.zip file.  Make sure to select the VCAT directory name.
