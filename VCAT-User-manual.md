@@ -34,53 +34,53 @@ Selenium test case will be generated with the sequence of commands instructing t
 
 4. Select Command: The select command is used to highlight a specific element on the web page. There are two types of possible select operation on the web page:
 
-   i.Select all <Type>: This is used to select all of the elements on the webpage of a particular type. The following types of elements are recognized by VCAT:
+   i. Select all <Type>: This is used to select all of the elements on the webpage of a particular type. The following types of elements are recognized by VCAT:
 
    a. **Link** : Link
 
    b. **Text box** : Text box
 
-   c.**Button** : Button
+   c. **Button** : Button
 
-   d.**Check box** : Check box
+   d. **Check box** : Check box
 
-   e.**Combo box** : Combo box
+   e. **Combo box** : Combo box
 
-   f.**Select** : Select
+   f. **Select** : Select
 
 Example usage: Select all Link, Select all button, Select all text box
 
-   ii.Select number *number: Once the elements have been numbered in the Step 4.a, this command is used to pick a particular element on which the user wants to trigger further action. Example: Select number 1
+   ii. Select number *number: Once the elements have been numbered in the Step 4.a, this command is used to pick a particular element on which the user wants to trigger further action. Example: Select number 1
 
-5.Deselect: Can be used to de-select all the selected elements on the page. 
+5. Deselect: Can be used to de-select all the selected elements on the page. 
 
-6.Click on number <number>: The command is used along with the select all command. Used to issue a click command to any selected element on the webpage. Example: Click on number 5
+6. Click on number <number>: The command is used along with the select all command. Used to issue a click command to any selected element on the webpage. Example: Click on number 5
 
-7.Click on <label>: Used to click a element that can be identified by an associated label on the webpage. Labels described by the aria tags can also be used in this command. Example : Click on home.
+7. Click on <label>: Used to click a element that can be identified by an associated label on the webpage. Labels described by the aria tags can also be used in this command. Example : Click on home.
 
-8.Enter value hash <keyname>: Used to set the value of the selected text box to the value of the key configured in the VCAT configuration page. If the given key in the command is not found in the configuration the command is ignored.
+8. Enter value hash <keyname>: Used to set the value of the selected text box to the value of the key configured in the VCAT configuration page. If the given key in the command is not found in the configuration the command is ignored.
 Example:
 
-   a.Select all text box.
+   a. Select all text box.
 
-   b.Select number 5
+   b. Select number 5
 
-   c.Enter value hash username
+   c. Enter value hash username
 
-9.Enter value <text> : Used to set the value of the selected text box to the given value.
+9. Enter value <text> : Used to set the value of the selected text box to the given value.
 Example:
 
-   a.Select all text box.
+   a. Select all text box.
    
-   b.Select number 5
+   b. Select number 5
    
-   c.Enter value “Java selenium”
+   c. Enter value “Java selenium”
 
-10.Set <label> as <value> : Used to set the value of the element identified by the label on the webpage to the given value. Example: set search as java
+10. Set <label> as <value> : Used to set the value of the element identified by the label on the webpage to the given value. Example: set search as java
 
-11.Open new tab: Used to launch a new blank tab 
+11. Open new tab: Used to launch a new blank tab 
 
-12.Open <url>: Used to launch the url provided in the command in the current tab. The url must be described with each separated qualified word in the url with a “dot”. Example: open google dot com to launch google.com.
+12. Open <url>: Used to launch the url provided in the command in the current tab. The url must be described with each separated qualified word in the url with a “dot”. Example: open google dot com to launch "google.com".
 
 13. Refresh page|webpage : Used to refresh the current tab.
 
@@ -88,13 +88,13 @@ Example:
 
 15. Go Forward: Used to trigger the forward button on the current tab.
 
-16.Close tab: Used to close the current tab
+16. Close tab: Used to close the current tab
 
-17.Close message: Used to close the message dialog displaying the selenium code.
+17. Close message: Used to close the message dialog displaying the selenium code.
 
 ## VCAT Configuration Page specific commands:
 
-1.Add row: Used to add a new row to the auto-complete configuration table
+1. Add row: Used to add a new row to the auto-complete configuration table
 
 2. Save: Used to save the changes made on the auto-complete configuration table
 
@@ -123,44 +123,76 @@ To ensure the microphone is working correctly on the computer please run the tes
 4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
 5. Click the LOAD UNPACKED button and select the extension directory.
 
-# List of websites to be used in the study participation
-1. Registration and Login : A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
-2. Google Search : To perform google search test case: [Google](www.google.com)
-3. Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
-4. Expedia flight search 
+# Testcases for the Study participation
 
-Testcase 1: Registration
+1. ### Testcase 1: Registration and Login
+A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
+   a. Open a new tab in the chrome browser.
+   b. Open the registration page : "www.prasadkrn.com/registration.php"
 
-1.	Open a new tab in the chrome browser.
-2.	Open the registration page:
- 
-1.	Computer Generate Test case
-2.	Computer Set text to email test@google.com
-3.	Computer Select all input
-4.	Computer Set text to number 2 hello
-5.	Computer Select all input
-6.	Computer Set text to number 3 hello
-7.	Computer Click button Register
-8.	Computer Complete test case 
+   Voice command sequence for registration : 
 
-Test case 2: Login
-1.	Open a new tab in the browser.
-2.	Open the login page:
+   1. Computer Generate Test case
+   2. Computer Set email to hash email
+   3. Computer Set password to hello
+   4. Computer Set repeat password to hello
+   5. Computer Click on Register
+   6. Computer Complete test case
 
- 
+   Voice command sequence for login : 
 
-1.	Computer generate test case
-2.	Computer set text to user name test@gmail.com
-3.	Computer set text to password hello
-4.	Computer click button login
-5.	Computer complete test case.
- 
-Test case 3: Google search
-1.	Open a new tab in the browser.
-2.	Open the google search page:
- 
-1.	Computer generate test case
-2.	Computer search for Java
-3.	Computer complete test case.
+   1. Computer generate test case
+   2. Computer set username to hash username
+   3. Computer set password to hello
+   4. Computer click on login
+   5. Computer complete test case.
 
+2. ### Testcase 2: Google Search : To perform google search test case: [Google](www.google.com)
 
+   1. Computer open new tab
+   2. Computer open google dot com
+   3. Computer generate test case
+   4. Computer set search as Java
+   5. Computer click on google search
+   6. Computer complete test case.
+
+3. ### Testcase 3:  Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
+
+   1. Computer open new tab
+   2. Computer open expedia dot com
+   3. Computer generate test case
+   4. Computer Select all text box
+   5. Computer Select number 4
+   6. Computer enter value Austin
+   7. Computer Select number 5
+   8. Computer enter value Dallas
+   9. Computer Select number 6
+   10. Computer enter value 10 August 2019
+   11. Computer Select number 7
+   12. Computer enter value 20 August 2019
+   13. Computer select all buttons
+   14. Computer click number 5
+   15. Computer complete test case
+
+4. ### Testcase 4:  Expedia flight search : To perform a flight search at the Expedia website [Expedia](www.expedia.com)
+
+   1. Computer open new tab
+   2. Computer open amazon dot com
+   3. Computer generate test case
+   4. Computer set search to paint brushes
+   5. Computer click on go
+   6. Computer scroll down
+   7. Computer select all images
+   8. Computer click on number 5
+   9. Computer Click on Add to cart
+   10. Computer complete test case
+
+5. ### Testcase 5: University of Texas at Arlington(UTA) website Navigation  : To navigate in the UTA website : [UTA](www.uta.edu)
+   1. Computer open new tab
+   2. Computer open uta dot edu
+   3. Computer generate test case
+   4. Computer scroll to end of the page
+   5. Computer click on link admissions
+   6. Computer scroll to end of the page
+   7. Computer click on apply today
+   8. Computer complete test case
