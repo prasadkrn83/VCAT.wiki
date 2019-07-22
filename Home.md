@@ -18,7 +18,7 @@ Reducing all background noise will significantly help increase the VCAT tools' v
 1. Download the VCAT extension from the following link and extract the contents to a folder named "VCAT".
    Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
 2. Open your chrome browser.
-3. Open the Extension Management page by navigating to [chrome://extensions](chrome://extensions).  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools, then selecting Extensions.
+3. Open the Extension Management page by navigating to **chrome://extensions**.  The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools, then selecting Extensions.
 4. Next, enable Developer Mode by clicking the toggle switch next to Developer mode.
 5. Click the LOAD UNPACKED button and select the VCAT extension directory, where you extracted the VCAT.zip file.  Make sure to select the VCAT directory name.
 
@@ -34,62 +34,52 @@ The VCAT tool requires users to speak commands in a specific syntax, as explaine
 
    ii. **Scroll Page Down**: Used to scroll the web page down by one screen.
 
-   iii. **Scroll Page to Top**: Used to scroll the web page to the top end.
+   iii. **Scroll Page to Top**: Used to scroll the web page to the top.
 
-   iv. **Scroll Page to End**:  Used to scroll the web page to the bottom end.
+   iv. **Scroll Page to End**:  Used to scroll the web page to the bottom.
 
-2. Generate Selenium Test case:
-Selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
 
-   i. Generate Test Case: This will turn on the test case generation mode of the tool. All of the successful voice commands will be recorded to be used in the test case generation.
+3. Select Command: The select command is used to highlight a specific element on the web page. There are two types of possible select operations on the web page:
 
-   ii. Complete Test Case: This will turn off the test case generation mode of the tool. In this mode the VCAT tool will continue to accept voice commands and try to execute it on the web page but does not record any steps. The Commands that have been recorded until then will be submitted to the VCAT service via an AJAX call. Once the VCAT service generates the test case and responds back to the VCAT tool, the generated source code is displayed on the browser on the overlay message dialog.
+   i. Select all <Type>: This is used to select all of the elements on the web page of a particular type. The following types of elements are recognized by VCAT:
 
-3. Close Message: Used to close the message dialog overlay from the Step 2.ii
+   a. **Links** : Link
 
-4. Select Command: The select command is used to highlight a specific element on the web page. There are two types of possible select operation on the web page:
+   b. **Text boxes** : Text box
 
-   i. Select all <Type>: This is used to select all of the elements on the webpage of a particular type. The following types of elements are recognized by VCAT:
+   c. **Buttons** : Button
 
-   a. **Link** : Link
+   d. **Check boxes** : Check box
 
-   b. **Text box** : Text box
+   e. **Combo boxes** : Combo box
 
-   c. **Button** : Button
+Example usage: Select all Links, Select all Buttons, Select all Text Boxes
 
-   d. **Check box** : Check box
+   ii. Select number <number>: Once the elements have been selected, they will be numbered. This command is used to select an element on which the user wants to trigger further action. Example: Select number 1
 
-   e. **Combo box** : Combo box
+5. **Deselect**: Can be used to deselect all selected elements on the page. 
 
-   f. **Select** : Select
+6. **Click on number <number>**: The command is used along with the select all command. Used to issue a click command to any selected element on the web page. Example: Click on Number 5.
 
-Example usage: Select all Link, Select all button, Select all text box
+7. **Click on <label>**: Used to click a element that can be identified by an associated label on the web page. Labels described by the aria tags can also be used in this command. Example : Click on Home.
 
-   ii. Select number *number: Once the elements have been numbered in the Step 4.a, this command is used to pick a particular element on which the user wants to trigger further action. Example: Select number 1
+8. **Enter Value <text>** : Used to set the value of the selected text box to the given value.
+Example of steps to enter text into a text box:
 
-5. Deselect: Can be used to de-select all the selected elements on the page. 
+   a. Select All Text Boxes.
+   b. Select Number 5.
+   c. Enter Value “Java selenium”.
 
-6. Click on number <number>: The command is used along with the select all command. Used to issue a click command to any selected element on the webpage. Example: Click on number 5
+9. **Enter Value Hash <keyname>**: Used to set the value of the currently selected text box, to the value of the key defined in the VCAT configuration page. If the given key in the command is not found in the configuration page, then the command is ignored.
 
-7. Click on <label>: Used to click a element that can be identified by an associated label on the webpage. Labels described by the aria tags can also be used in this command. Example : Click on home.
+Example of steps to use Hash Values:
 
-8. Enter value hash <keyname>: Used to set the value of the selected text box to the value of the key configured in the VCAT configuration page. If the given key in the command is not found in the configuration the command is ignored.
-Example:
+   a. Select All Text Boxes.
+   b. Select Number 5.
+   c. Enter Value Hash UserName
+      (note - in this example, UserName was predefined as a key-value pair in the configurations page.)
 
-   a. Select all text box.
 
-   b. Select number 5
-
-   c. Enter value hash username
-
-9. Enter value <text> : Used to set the value of the selected text box to the given value.
-Example:
-
-   a. Select all text box.
-   
-   b. Select number 5
-   
-   c. Enter value “Java selenium”
 
 10. Set <label> as <value> : Used to set the value of the element identified by the label on the webpage to the given value. Example: set search as java
 
@@ -105,7 +95,14 @@ Example:
 
 16. Close tab: Used to close the current tab
 
-17. Close message: Used to close the message dialog displaying the selenium code.
+17. Generate Selenium Test case:
+Selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
+
+   i. Generate Test Case: This will turn on the test case generation mode of the tool. All of the successful voice commands will be recorded to be used in the test case generation.
+
+   ii. Complete Test Case: This will turn off the test case generation mode of the tool. In this mode the VCAT tool will continue to accept voice commands and try to execute it on the web page but does not record any steps. The Commands that have been recorded until then will be submitted to the VCAT service via an AJAX call. Once the VCAT service generates the test case and responds back to the VCAT tool, the generated source code is displayed on the browser on the overlay message dialog.
+
+3. Close Message: Used to close the message dialog overlay from the Step 2.ii
 
 ## VCAT Configuration Page specific commands:
 
