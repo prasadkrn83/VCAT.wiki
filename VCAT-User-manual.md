@@ -109,6 +109,16 @@ Example:
 ## VCAT Trigger word:
 After prolonged inactivity in VCAT, the speech recognition would go into a sleep mode. A detection of any speech would activate VCAT again into listening mode. Sometimes it was observed that the first word was missed between the activation of VCAT into the listening mode and recognition of the spoken words. Hence to ensure that the complete command is recognized a hot word “computer” is used. Hence every command in VCAT should be prefixed by the hot word “Computer”. Skipping the hot word would not stop the VCAT from recognizing or executing the recognized command but the efficiency of success is low.
  
+## Auto complete configuration
+In situation where certain texts have to be used in text box which are not normal english words the auto complete configuration can be used. The auto complete entries are identified by "key"-"value" pair. The key denotes the reference to the text value and the the "value" denotes its value. 
+
+Note: The requirement for the auto complete to work the key must be a normal english word recognizable by the VCAT tool.
+
+For example say a user has a username as "user_12name"
+This is not an normal english word and it can be configured in the auto complete configuration as "username"="user_12name".
+To reference this entry while filling up any form text field, the key must be referenced as **hash <key>**
+Example : Set value to hash username
+This command will set the selected text field value to "user_12name"
 
 # Testing of Microphone on the computer
 To ensure the microphone is working correctly on the computer please run the test on your computer as described in the following link:
@@ -124,6 +134,14 @@ To ensure the microphone is working correctly on the computer please run the tes
 5. Click the LOAD UNPACKED button and select the extension directory.
 
 # Testcases for the Study participation
+
+a. After installing the VCAT extension restart the browser. 
+b. The VCAT configuration page opens by default. Keep it opened at all time to enable VCAT to recognize and execute voice commands.
+c. In the options page enter the study participation username as provided to you and click set.
+
+## Setting Auto complete configuration.
+
+Create an auto complete configuration entry as  "username"="test@gmail.com" 
 
   ### Testcase 1: Registration and Login
 
