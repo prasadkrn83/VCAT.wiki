@@ -125,8 +125,9 @@ To ensure the microphone is working correctly on the computer please run the tes
 
 # Testcases for the Study participation
 
-1. ### Testcase 1: Registration and Login
-A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
+  ### Testcase 1: Registration and Login
+
+  A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
 
    a. Open a new tab in the chrome browser.
 
@@ -149,7 +150,7 @@ A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/regis
    4. Computer click on login
    5. Computer complete test case.
 
-2. ### Testcase 2: Google Search : To perform google search test case: [Google](www.google.com)
+### Testcase 2: Google Search : To perform google search test case: [Google](www.google.com)
 
    1. Computer open new tab
    2. Computer open google dot com
@@ -158,7 +159,7 @@ A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/regis
    5. Computer click on google search
    6. Computer complete test case.
 
-3. ### Testcase 3:  Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
+### Testcase 3:  Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
 
    1. Computer open new tab
    2. Computer open expedia dot com
@@ -176,7 +177,7 @@ A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/regis
    14. Computer click number 5
    15. Computer complete test case
 
-4. ### Testcase 4:  Expedia flight search : To perform a flight search at the Expedia website [Expedia](www.expedia.com)
+### Testcase 4:  Expedia flight search : To perform a flight search at the Expedia website [Expedia](www.expedia.com)
 
    1. Computer open new tab
    2. Computer open amazon dot com
@@ -189,7 +190,7 @@ A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/regis
    9. Computer Click on Add to cart
    10. Computer complete test case
 
-5. ### Testcase 5: University of Texas at Arlington(UTA) website Navigation  : To navigate in the UTA website : [UTA](www.uta.edu)
+ ### Testcase 5: University of Texas at Arlington(UTA) website Navigation  : To navigate in the UTA website : [UTA](www.uta.edu)
    1. Computer open new tab
    2. Computer open uta dot edu
    3. Computer generate test case
