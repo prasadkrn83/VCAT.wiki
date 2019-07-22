@@ -18,7 +18,7 @@ b. The VCAT configuration page will open by default. Keep it open at all times, 
 c. In the options page, enter the study participation username as provided to you and click set.
 
 # Post-Participation Survey
-After you've completed the following steps and test cases, please remember to complete the post-participation survey. 
+After you've completed the following steps and test cases, please remember to complete the [Post Participation Survey](https://uta.qualtrics.com/jfe/form/SV_2nQ2UXhYqBxCX0F)
 
 ## Setting-up the Auto Complete Configuration Section.
 1. Create an auto complete configuration entry as  "username"="_username provided to you_".
@@ -103,4 +103,4 @@ A simple Registration and login test case.
    7. Computer Click on Apply Today
    8. Computer Complete Test Case
 
-### Reminder - Please Complete the Post-Participation Survey
+### Reminder - Please Complete the [Post Participation Survey](https://uta.qualtrics.com/jfe/form/SV_2nQ2UXhYqBxCX0F)
