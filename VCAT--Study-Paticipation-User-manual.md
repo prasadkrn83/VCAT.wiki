@@ -141,30 +141,37 @@ c. In the options page enter the study participation username as provided to you
 
 ## Setting Auto complete configuration.
 
-Create an auto complete configuration entry as  "username"="test@gmail.com" 
+Create an auto complete configuration entry as  "username"="_username provided to you_" 
+
+Create an auto complete configuration entry as  "emailid"="test@gmail.com"
+
+Create an auto complete configuration entry as  "password"="_password of your choice_" 
+ 
+
 
   ### Testcase 1: Registration and Login
 
-  A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
+  A simple Registration and login test case : [Testcase 1](http://www.prasadkrn.com/register.php)
 
    a. Open a new tab in the chrome browser.
 
-   b. Open the registration page : "www.prasadkrn.com/registration.php"
+   b. Open the registration page : "http://www.prasadkrn.com/register.php"
 
    Voice command sequence for registration : 
 
    1. Computer Generate Test case
-   2. Computer Set email to hash email
-   3. Computer Set password to hello
-   4. Computer Set repeat password to hello
+   2. Computer Set username as hash username
+   2. Computer Set email as hash email
+   3. Computer Set password as hash password
+   4. Computer Set repeat password as hash password
    5. Computer Click on Register
    6. Computer Complete test case
 
    Voice command sequence for login : 
 
    1. Computer generate test case
-   2. Computer set username to hash username
-   3. Computer set password to hello
+   2. Computer set username as hash username
+   3. Computer set password as hash password
    4. Computer click on login
    5. Computer complete test case.
 
