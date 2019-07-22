@@ -17,6 +17,9 @@ a. After installing the VCAT extension, please restart your chrome browser.
 b. The VCAT configuration page will open by default. Keep it open at all times, to enable VCAT to recognize and execute voice commands.
 c. In the options page, enter the study participation username as provided to you and click set.
 
+# Post-Participation Survey
+After you've completed the following steps and test cases, please remember to complete the post-participation survey. 
+
 ## Setting-up the Auto Complete Configuration Section.
 1. Create an auto complete configuration entry as  "username"="_username provided to you_".
 2. Create an auto complete configuration entry as  "emailid"="test@gmail.com".
@@ -89,7 +92,7 @@ A simple Registration and login test case.
    9. Computer Click on Add To Cart
    10. Computer Complete Test Case
 
- ### Test Case 5: University of Texas at Arlington (UTA) Website Navigation
+### Test Case 5: University of Texas at Arlington (UTA) Website Navigation
 
    1. Computer Open New Tab
    2. Computer Open UTA Dot Edu
@@ -99,3 +102,5 @@ A simple Registration and login test case.
    6. Computer Scroll Page to End
    7. Computer Click on Apply Today
    8. Computer Complete Test Case
+
+### Reminder - Please Complete the Post-Participation Survey
