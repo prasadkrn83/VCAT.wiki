@@ -1,40 +1,30 @@
-.# Introduction
+# Introduction
 Voice Controlled Accessibility and Testing(VCAT) tool is primarily aimed to help users to perform the following two tasks:
-.Webpage navigation by giving voice commands.
-2.	Automatically generate Java-Selenium testcases.
+1. Webpage navigation by giving voice commands.
+2. Automatically generate Java-Selenium testcases.
+
 VCAT is a chrome browser extension that runs on the browser. The tool waits for the users to speak into the microphone and provide instructions and tries to execute the command on the webpage that is currently open. The following are the requirements for VCAT to work currently:
-1.	Once instance of VCAT options page must be open at all the times.
-2.	A working microphone is connected to the computer.
+1. Once instance of VCAT options page must be open at all the times.
+2. A working microphone is connected to the computer.
+
 When VCAT tool is installed for the first time, the browser requests permission for access for Microphone access. The user must click allow to let the tool get access to the microphone.
 The tool executes the commands that are given by the user on the currently active tab.
 
-2.	Testing of Headset on the computer
-3.	Steps to install VCAT
-4.	List of websites to be used in the participation
-5.	Testcase 1: Registration Module
-6.	Testcase 2: Login Module
-7.	Testcase 3: Shopping cart module
-8.	Testcase 4: Google Search
-9.	Testcase 5: Wikipedia lookup
-10.	Conclusion
- 
-1.	Introduction
-VCAT commands
+## List of commands available on the VCAT tool
 The VCAT tool expects users to speak the command in a specific syntax as explained below:
-1.	The following are the types of fields that the user can identify on the webpage:
-List of commands available on the VCAT tool:
-1.	Scrolling on the webpage:
-a.	Scroll Page Up: Used to scroll the web page up by one screen.
-b.	Scroll Page Down: Used to scroll the web page down by one screen.
-c.	Scroll Page to Top: Used to scroll the web page to the top end.
-d.	Scroll Page to End:  Used to scroll the web page to the bottom end.
-2.	Generate Selenium Test case:
+
+1. Scrolling on the webpage:
+   a. Scroll Page Up: Used to scroll the web page up by one screen.
+   b. Scroll Page Down: Used to scroll the web page down by one screen.
+   c. Scroll Page to Top: Used to scroll the web page to the top end.
+   d. Scroll Page to End:  Used to scroll the web page to the bottom end.
+2. Generate Selenium Test case:
 Selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
-a.	Generate Test Case: This will turn on the test case generation mode of the tool. All of the successful voice commands will be recorded to be used in the test case generation.
-b.	Complete Test Case: This will turn off the test case generation mode of the tool. In this mode the VCAT tool will continue to accept voice commands and try to execute it on the web page but does not record any steps. The Commands that have been recorded until then will be submitted to the VCAT service via an AJAX call. Once the VCAT service generates the test case and responds back to the VCAT tool, the generated source code is displayed on the browser on the overlay message dialog.
-3.	Close Message: Used to close the message dialog overlay from the Step 2.b
-4.	Select Command: The select command is used to highlight a specific element on the web page. There are two types of possible select operation on the web page:
-a.	Select all <Type>: This is used to select all of the elements on the webpage of a particular type. The following types of elements are recognized by VCAT:
+   a. Generate Test Case: This will turn on the test case generation mode of the tool. All of the successful voice commands will be recorded to be used in the test case generation.
+   b. Complete Test Case: This will turn off the test case generation mode of the tool. In this mode the VCAT tool will continue to accept voice commands and try to execute it on the web page but does not record any steps. The Commands that have been recorded until then will be submitted to the VCAT service via an AJAX call. Once the VCAT service generates the test case and responds back to the VCAT tool, the generated source code is displayed on the browser on the overlay message dialog.
+3. Close Message: Used to close the message dialog overlay from the Step 2.b
+4. Select Command: The select command is used to highlight a specific element on the web page. There are two types of possible select operation on the web page:
+   a.Select all <Type>: This is used to select all of the elements on the webpage of a particular type. The following types of elements are recognized by VCAT:
 
 Element on the Webpage	VCAT name 
 Link	Link
@@ -89,6 +79,26 @@ VCAT Configuration Page specific commands:
 VCAT Trigger word:
 After prolonged inactivity in VCAT, the speech recognition would go into a sleep mode. A detection of any speech would activate VCAT again into listening mode. Sometimes it was observed that the first word was missed between the activation of VCAT into the listening mode and recognition of the spoken words. Hence to ensure that the complete command is recognized a hot word “computer” is used. Hence every command in VCAT should be prefixed by the hot word “Computer”. Skipping the hot word would not stop the VCAT from recognizing or executing the recognized command but the efficiency of success is low.
  
+
+# Testing of Microphone on the computer
+To ensure the microphone is working correctly on the computer please run the test on your computer as described in the following link:
+* [Test microphone on Windows](https://support.microsoft.com/en-us/help/4027981/windows-10-how-to-set-up-and-test-microphones)
+* [Test microphone on MAC](https://support.apple.com/guide/mac-help/control-access-to-your-microphone-on-mac-mchla1b1e1fe/mac)
+
+# Steps to install VCAT
+1. Download the VCAT extension from the following link and extract its content to a folder "VCAT"
+   Link to Download VCAT : [VCAT](https://github.com/prasadkrn83/VCAT/archive/master.zip)
+2. Launch chrome browser
+3. Open the Extension Management page by navigating to chrome://extensions.The Extension Management page can also be opened by clicking on the Chrome menu, hovering over More Tools then selecting Extensions.
+4. Enable Developer Mode by clicking the toggle switch next to Developer mode.
+5. Click the LOAD UNPACKED button and select the extension directory.
+
+# List of websites to be used in the study participation
+1. Registration and Login : A simple Registration and login test case : [Testcase 1](www.prasadkrn.com/registration.php)
+2. Google Search : To perform google search test case: [Google](www.google.com)
+3. Amazon Shopping cart : Search for an item on amazon and add to shopping cart test case : [Amazon](www.amazon.com)
+4. Expedia flight search 
+
 Testcase 1: Registration
 
 1.	Open a new tab in the chrome browser.
