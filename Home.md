@@ -35,7 +35,7 @@ The VCAT tool requires users to speak commands in a specific syntax, as explaine
 
    ii. **Open <url>**: Used to launch the url provided in the command on the current tab. Example: open google dot com to launch "google.com".
 
-  iii. **Refresh** | **Refresh Web Page**: Used to refresh the current tab.
+   iii. **Refresh** | **Refresh Web Page**: Used to refresh the current tab.
 
    iv. **Go Back**: Used to trigger the back button click on the current tab
 
@@ -58,19 +58,19 @@ The VCAT tool requires users to speak commands in a specific syntax, as explaine
 
    i. Select all <Type>: This is used to select all of the elements on the web page of a particular type. The following types of elements are recognized by VCAT:
 
-   a. **Links** : Link
+     a. **Links** : Link
 
-   b. **Text boxes** : Text box
+     b. **Text boxes** : Text box
 
-   c. **Buttons** : Button
+     c. **Buttons** : Button
 
-   d. **Check boxes** : Check box
+     d. **Check boxes** : Check box
 
-   e. **Combo boxes** : Combo box
+     e. **Combo boxes** : Combo box
 
-Example usage: Select all Links, Select all Buttons, Select all Text Boxes
-
-   ii. Select number <number>: Once the elements have been selected, they will be numbered. This command is used to select an element on which the user wants to trigger further action. Example: Select number 1
+     Example usage: Select all Links, Select all Buttons, Select all Text Boxes
+   
+   ii. **Select Number 'number'**: Once the elements have been selected, they will be numbered. This command is used to select an element on which the user wants to trigger further action. Example: Select number 1
 
    iii. **Deselect**: Can be used to deselect all selected elements on the page. 
 
@@ -88,17 +88,22 @@ Example usage: Select all Links, Select all Buttons, Select all Text Boxes
 Example of steps to enter text into a text box:
 
    a. Select All Text Boxes.
+
    b. Select Number 5.
+
    c. Enter Value “Java selenium”.
 
    iii. **Enter Value Hash <keyname>**: Used to set the value of the currently selected text box, to the value of the key defined in the VCAT configuration page. If the given key in the command is not found in the configuration page, then the command is ignored.
 
-Example of steps to use Hash Values:
+   Example of steps to use Hash Values:
 
-   a. Select All Text Boxes.
-   b. Select Number 5.
-   c. Enter Value Hash UserName
-      (note - in this example, UserName was predefined as a key-value pair in the configurations page.)
+     a. Select All Text Boxes.
+
+     b. Select Number 5.
+
+     c. Enter Value Hash UserName
+        (note - in this example, UserName was predefined as a key-value pair in the configurations page.)
+
 
 4. Generate Selenium Test Case
 A selenium test case will be generated with the sequence of commands instructing the VCAT as follows:
