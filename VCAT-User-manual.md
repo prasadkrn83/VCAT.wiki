@@ -1,8 +1,6 @@
 .# Introduction
 Voice Controlled Accessibility and Testing(VCAT) tool is primarily aimed to help users to perform the following two tasks:
-.
-***
-Webpage navigation by giving voice commands.
+.Webpage navigation by giving voice commands.
 2.	Automatically generate Java-Selenium testcases.
 VCAT is a chrome browser extension that runs on the browser. The tool waits for the users to speak into the microphone and provide instructions and tries to execute the command on the webpage that is currently open. The following are the requirements for VCAT to work currently:
 1.	Once instance of VCAT options page must be open at all the times.
