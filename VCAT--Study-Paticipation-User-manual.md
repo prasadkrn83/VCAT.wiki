@@ -38,8 +38,8 @@ A simple Registration and login test case.
    2. Computer Set Username as Hash Username
    2. Computer Set Email as Hash Email
    3. Computer Set Password as Hash Password
-   4. Computer Set Repeat Password as Hash Password
-   5. Computer Click on Register
+   4. Computer Set Confirm Password as Hash Password
+   5. Computer Click on Submit
    6. Computer Complete Test Case
 
    Voice command sequence for login: 
