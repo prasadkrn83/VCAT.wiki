@@ -72,9 +72,9 @@ A simple Registration and login test case.
    7. Computer Select Number <#> _(Note - the # corresponding to the Destination field.) _
    8. Computer Enter Value New York
    9. Computer Select Number <#> _(Note - the # corresponding to the Departure date field.) _
-   10. Computer enter value 10 August 2019
+   10. Computer Enter value 10 August 2019
    11. Computer Select number <#> _(Note - the # corresponding to the Return date field.) _
-   12. Computer enter value 20 August 2019
+   12. Computer Enter value 20 August 2019
    13. Computer Select All Buttons
    14. Computer Click Number <#> _(Note - the # corresponding to the Flight Search button.) _
    15. Computer Complete Test Case
@@ -85,10 +85,10 @@ A simple Registration and login test case.
    2. Computer Open Amazon Dot Com
    3. Computer Generate Test Case
    4. Computer Set Search as Paint Brushes
-   5. Computer Click on Go
+   5. Computer Submit
    6. Computer Scroll Page Down
-   7. Computer Select All Images
-   8. Computer Click on Number <#> _(Note - any # corresponding to any image of Paint Brushes) _
+   7. Computer Select All Links
+   8. Computer Click Number <#> _(Note - any # corresponding to any image of Paint Brushes) _
    9. Computer Click on Add To Cart
    10. Computer Complete Test Case
 
