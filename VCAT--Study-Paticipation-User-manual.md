@@ -22,7 +22,7 @@ After you've completed the following steps and test cases, please remember to co
 
 ## Setting-up the Auto Complete Configuration Section.
 1. Create an auto complete configuration entry as  "username"="_username provided to you_".
-2. Create an auto complete configuration entry as  "emailid"="test@gmail.com".
+2. Create an auto complete configuration entry as  "email"="test@gmail.com".
 3. Create an auto complete configuration entry as  "password"="_password of your choice_".
    (Note - please do not use a personal password, since this information is stored for using VCAT to test a login page, as part of participation study.  Therefore, please use a generic, non-personal password.)  
 
