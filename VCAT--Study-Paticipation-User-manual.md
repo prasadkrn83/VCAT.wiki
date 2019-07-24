@@ -27,7 +27,7 @@ After you've completed the following steps and test cases, please remember to co
    (Note - please do not use a personal password, since this information is stored for using VCAT to test a login page, as part of participation study.  Therefore, please use a generic, non-personal password.)  
 
 ### Test Case 1: Registration and Login
-A simple Registration and login test case. 
+A simple Registration and login test case. The demo of the execution of this test case is available on this link: [Test case 1 demo](https://youtu.be/wqvZv4_lBfM)
 
    a. With the VCAT options tab open, open a new tab in the chrome browser.
    b. Open the test registration page, in the new tab: [http://www.prasadkrn.com/register.php](http://www.prasadkrn.com/register.php)
